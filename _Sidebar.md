@@ -1,8 +1,10 @@
-**[[Introduction|Home]]**   
-🏘️ **[[Architecture|Overview]]**   
-&nbsp;&nbsp;[[Overview]]   
-&nbsp;&nbsp;[[Modular design]]   
-&nbsp;&nbsp;[[Core infrastructure]]   
-&nbsp;&nbsp;[[Creating modules]]   
-&nbsp;&nbsp;[[Go your own way]]
+#### 👋 Introduction
+- [[Welcome|Home]]
+***
+#### 📐 Architecture
+- [[Overview]]   
+- [[Modular design]]   
+- [[Core infrastructure]]   
+- [[Creating modules]]   
+- [[Go your own way]]
 ***
