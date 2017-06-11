@@ -7,6 +7,7 @@
 - [[Core infrastructure]]   
 - [[Creating modules]]   
 - [[Go your own way]]
+- [[Architectural principles]]
 ***
 #### 🎁 Product 
 - [[Vision]]
