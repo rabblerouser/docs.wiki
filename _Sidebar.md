@@ -1,5 +1,5 @@
 ### Rabble Rouser
 ***
 Architecture
-[[Overview]]
+- [[Overview]]
 ***
