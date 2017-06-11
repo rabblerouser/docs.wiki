@@ -1,5 +1,5 @@
 **[[Overview|Home]]**   
-**[[Architecture|Overview]]**   
+🏘️ **[[Architecture|Overview]]**   
 &nbsp;&nbsp;[[Overview]]   
 &nbsp;&nbsp;[[Modular design]]   
 &nbsp;&nbsp;[[Core infrastructure]]   
