@@ -10,9 +10,9 @@
 - [[Architectural principles]]
 ***
 #### 🎁 Product 
-- [[Vision]]
+- [[Vision|Product Vision]]
 - [[Goals]]
-- [[Assets| Product Assets]]
+- [[Assets|Product Assets]]
 ***
 #### 🔣 Domain
 - [[Concept maps]]
