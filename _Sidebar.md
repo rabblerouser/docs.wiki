@@ -12,6 +12,7 @@
 #### 🎁 Product 
 - [[Vision]]
 - [[Goals]]
+- [[Assets| Product Assets]]
 ***
 #### 🔣 Domain
 - [[Concept maps]]
