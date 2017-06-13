@@ -1,5 +1,3 @@
-# Overview
-
 Rabble Rouser uses event streaming. Essentially, applications can emit events onto a Kinesis stream and have other applications listen for these events.
 
 Events are of a particular structure (JSON), but most of the payload is up to you.
