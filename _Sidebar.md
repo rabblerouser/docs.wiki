@@ -1,5 +1,5 @@
 #### 👋 Introduction
-- [[Welcome|Home]]
+- [[Welcome]]
 ***
 #### 📐 Technical Architecture
 - [[Overview | Technical Overview]]   
