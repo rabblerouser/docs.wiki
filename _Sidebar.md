@@ -2,7 +2,7 @@
 - [[Welcome|Home]]
 ***
 #### 📐 Technical Architecture
-- [[Overview]]   
+- [[Overview | Technical Overview]]   
 - [[Modular design]]   
 - [[Core infrastructure]]   
 - [[Creating modules]]   
