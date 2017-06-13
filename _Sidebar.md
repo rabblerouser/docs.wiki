@@ -17,3 +17,5 @@
 #### 🔣 Domain
 - [[Concept maps]]
 ***
+#### 🔗 Links
+- [[Resources|External Resources]]
